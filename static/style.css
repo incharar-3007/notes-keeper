@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* =========================
+   GLOBAL BACKGROUND
+========================= */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* =========================
+   LOGIN / REGISTER PAGE
+========================= */
+.auth-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-card {
+    width: 340px;
+    padding: 30px;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,0.3);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+
+    color: white;
+    text-align: center;
+}
+
+.auth-card h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.auth-card p {
+    font-size: 13px;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+
+    border-radius: 12px;
+    border: none;
+
+    outline: none;
+    font-size: 14px;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 12px;
+
+    margin-top: 10px;
+
+    border-radius: 12px;
+    border: none;
+
+    background: #ff6b6b;
+    color: white;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.auth-card button:hover {
+    background: #ff4757;
+}
+
+.auth-card a {
+    display: block;
+    margin-top: 10px;
+    color: white;
+    font-size: 13px;
+}
+
+/* =========================
+   DASHBOARD LAYOUT
+========================= */
+.app {
+    padding: 20px;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 25px;
+
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+
+    color: white;
+}
+
+/* NAV */
+.nav a {
+    text-decoration: none;
+    color: white;
+
+    padding: 8px 14px;
+    margin-left: 10px;
+
+    border-radius: 10px;
+
+    background: rgba(255,255,255,0.15);
+
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.3);
+}
+
+/* SEARCH */
+.search-bar {
+    margin: 20px 0;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 12px;
+
+    border-radius: 12px;
+    border: none;
+
+    outline: none;
+
+    font-size: 14px;
+}
+
+/* NOTES GRID */
+.notes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 15px;
+}
+
+/* NOTE CARD */
+.note-box {
+    background: white;
+    padding: 16px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+
+    transition: 0.3s;
+
+    border-left: 5px solid #6c5ce7;
+}
+
+.note-box:hover {
+    transform: translateY(-6px);
+}
+
+/* TITLE */
+.note-title {
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+/* CONTENT */
+.note-content {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* BUTTONS */
+.btns a {
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-right: 5px;
+}
+
+/* EDIT */
+.edit {
+    background: #f39c12;
+    color: white;
+}
+
+/* DELETE */
+.delete {
+    background: #e74c3c;
+    color: white;
+}
+
+/* FORM PAGES (CREATE / EDIT) */
+.form-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-card {
+    width: 400px;
+    padding: 25px;
+
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+
+    color: white;
+}
+
+.form-card input,
+.form-card textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+
+    border-radius: 10px;
+    border: none;
+
+    outline: none;
+}
+
+.form-card button {
+    width: 100%;
+    padding: 12px;
+
+    border-radius: 10px;
+    border: none;
+
+    background: #00d2ff;
+    color: white;
+
+    font-weight: 600;
+}

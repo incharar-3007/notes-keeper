@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app">
+
+    <div class="header">
+        <h2>🧠 My Notes</h2>
+
+        <div class="nav">
+            <a href="/create">+ Create</a>
+            <a href="/logout">Logout</a>
+        </div>
+    </div>
+
+    <form class="search-bar" action="/search">
+        <input type="text" name="q" placeholder="Search notes...">
+    </form>
+
+    <div class="notes-container">
+
+        {% for note in notes %}
+        <div class="note-box">
+
+            <div class="note-title">{{ note.title }}</div>
+            <div class="note-content">{{ note.content }}</div>
+
+            <div class="btns">
+                <a class="edit" href="/edit/{{ note.id }}">Edit</a>
+                <a class="delete" href="/delete/{{ note.id }}">Delete</a>
+            </div>
+
+        </div>
+        {% endfor %}
+
+    </div>
+
+</div>
+
+</body>
+</html>
